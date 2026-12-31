@@ -1,4 +1,4 @@
-SOL PWA — FIRST WORKING VERSION.
+SOL PWA — FIRST WORKING VERSION
 
 Files:
 - index.html: app interface and functionality
